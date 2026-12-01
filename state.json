@@ -203,9 +203,9 @@
   }
  ],
  "pending_exits": {},
- "last_bar": "2026-11-27",
+ "last_bar": "2026-11-30",
  "last_evening": {
-  "bar": "2026-11-27",
-  "text": "**IBS callout bot \u2014 signals from the Fri Nov 27 close**\n\nNo action at the Mon Nov 30 open.\n\n```\nSPY: close 728.32  IBS 0.91\nQQQ: close 650.99  IBS 0.98\nIWM: close 273.79  IBS 0.95\nDIA: close 507.60  IBS 0.95\n```"
+  "bar": "2026-11-30",
+  "text": "**IBS callout bot \u2014 signals from the Mon Nov 30 close**\n\nNo action at the Tue Dec 1 open.\n\n```\nSPY: close 732.92  IBS 0.59\nQQQ: close 658.15  IBS 0.57\nIWM: close 273.60  IBS 0.43\nDIA: close 507.43  IBS 0.14\n```"
  }
 }
