@@ -15,23 +15,23 @@
   "AMD": {
    "entry_month": "2026-09"
   },
-  "CVX": {
-   "entry_month": "2026-11"
-  },
   "TXN": {
-   "entry_month": "2026-11"
-  },
-  "ADI": {
    "entry_month": "2026-11"
   },
   "HUM": {
    "entry_month": "2026-11"
   },
-  "XOM": {
-   "entry_month": "2026-11"
+  "AMGN": {
+   "entry_month": "2026-12"
+  },
+  "GILD": {
+   "entry_month": "2026-12"
+  },
+  "DE": {
+   "entry_month": "2026-12"
   }
  },
- "last_rebalanced_month": "2026-11",
+ "last_rebalanced_month": "2026-12",
  "history": [
   {
    "sym": "KLAC",
@@ -57,6 +57,21 @@
    "sym": "SLB",
    "entry_month": "2026-09",
    "exit_month": "2026-11"
+  },
+  {
+   "sym": "XOM",
+   "entry_month": "2026-11",
+   "exit_month": "2026-12"
+  },
+  {
+   "sym": "ADI",
+   "entry_month": "2026-11",
+   "exit_month": "2026-12"
+  },
+  {
+   "sym": "CVX",
+   "entry_month": "2026-11",
+   "exit_month": "2026-12"
   }
  ]
 }
