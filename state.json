@@ -203,9 +203,9 @@
   }
  ],
  "pending_exits": {},
- "last_bar": "2026-11-30",
+ "last_bar": "2026-12-01",
  "last_evening": {
-  "bar": "2026-11-30",
-  "text": "**IBS callout bot \u2014 signals from the Mon Nov 30 close**\n\nNo action at the Tue Dec 1 open.\n\n```\nSPY: close 732.92  IBS 0.59\nQQQ: close 658.15  IBS 0.57\nIWM: close 273.60  IBS 0.43\nDIA: close 507.43  IBS 0.14\n```"
+  "bar": "2026-12-01",
+  "text": "**IBS callout bot \u2014 signals from the Tue Dec 1 close**\n\u26a0\ufe0f **Late message:** the Wed Dec 2 open (9:30 AM ET) has already passed. Check the current price before placing anything; if the ETF has gapped far from the close, skipping is allowed.\n\nNo action at the Wed Dec 2 open.\n\n```\nSPY: close 739.05  IBS 0.82\nQQQ: close 670.01  IBS 0.91\nIWM: close 275.52  IBS 0.72\nDIA: close 509.16  IBS 0.68\n```"
  }
 }
