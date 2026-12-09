@@ -48,6 +48,8 @@ jobs:
         if: github.event.schedule == '15 21 * * 1-5' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'evening')
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          ALPACA_API_KEY_ID: ${{ secrets.ALPACA_API_KEY_ID }}
+          ALPACA_API_SECRET_KEY: ${{ secrets.ALPACA_API_SECRET_KEY }}
           TRADIER_API_KEY: ${{ secrets.TRADIER_API_KEY }}
           TRADIER_BASE_URL: ${{ secrets.TRADIER_BASE_URL }}
         run: python ibs_callout_bot.py --webhook "$DISCORD_WEBHOOK"
@@ -58,6 +60,8 @@ jobs:
         if: github.event.schedule == '7 14 * * 1-5' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'morning')
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          ALPACA_API_KEY_ID: ${{ secrets.ALPACA_API_KEY_ID }}
+          ALPACA_API_SECRET_KEY: ${{ secrets.ALPACA_API_SECRET_KEY }}
           TRADIER_API_KEY: ${{ secrets.TRADIER_API_KEY }}
           TRADIER_BASE_URL: ${{ secrets.TRADIER_BASE_URL }}
           SCHEDULED_FOR_ET: ${{ inputs.scheduled_for_et }}
