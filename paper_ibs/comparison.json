@@ -1,32 +1,38 @@
 {
   "accounts": {
     "original": {
-      "cash": 1456.5682115706077,
+      "cash": 1092.4261586779558,
       "unsettled": [],
-      "positions": {},
+      "positions": {
+        "DIA": {
+          "entry_date": "2026-12-07",
+          "shares": 0.7198292717278097
+        }
+      },
       "orders": {
-        "buys": [
-          "DIA"
-        ],
+        "buys": [],
         "sells": []
       },
       "peak": 1500.0,
       "max_drawdown": -0.060937953874116046,
-      "fills": 8
+      "fills": 9
     },
     "cap85": {
-      "cash": 1456.3625196079101,
+      "cash": 1092.2718897059326,
       "unsettled": [],
-      "positions": {},
+      "positions": {
+        "DIA": {
+          "entry_date": "2026-12-07",
+          "shares": 0.7197276197114245
+        }
+      },
       "orders": {
-        "buys": [
-          "DIA"
-        ],
+        "buys": [],
         "sells": []
       },
       "peak": 1500.0,
       "max_drawdown": -0.05559755206577177,
-      "fills": 8
+      "fills": 9
     }
   },
   "history": [
@@ -657,6 +663,45 @@
           "buys": [
             "DIA"
           ],
+          "sells": []
+        },
+        "max_drawdown": -0.05559755206577177
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "original": {
+        "equity": 1457.7539027569733,
+        "exposure": 0.25061002641673075,
+        "fills": [
+          {
+            "side": "buy",
+            "ticker": "DIA",
+            "price": 505.8728051147461,
+            "amount": 364.1420528926519
+          }
+        ],
+        "skipped": [],
+        "next_open": {
+          "buys": [],
+          "sells": []
+        },
+        "max_drawdown": -0.060937953874116046
+      },
+      "cap85": {
+        "equity": 1457.548043354711,
+        "exposure": 0.2506100264167308,
+        "fills": [
+          {
+            "side": "buy",
+            "ticker": "DIA",
+            "price": 505.8728051147461,
+            "amount": 364.09062990197754
+          }
+        ],
+        "skipped": [],
+        "next_open": {
+          "buys": [],
           "sells": []
         },
         "max_drawdown": -0.05559755206577177
