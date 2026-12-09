@@ -140,7 +140,7 @@ def fetch_stooq(ticker, days=90):
 
 
 def fetch_tradier(ticker, days=90):
-    """Daily OHLC from Tradier (needs the TRADIER_API_KEY secret; see tradier.py)."""
+    """Daily OHLC from Tradier, or from Alpaca's consolidated bars when only the Alpaca keys are set (see tradier.py)."""
     return tradier.daily_bars(ticker, days=days)
 
 
