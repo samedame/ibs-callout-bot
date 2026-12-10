@@ -3,9 +3,9 @@
   "DIA": {
    "entry_date": "2026-12-07",
    "signal_ibs": 0.084,
-   "bars": 1,
+   "bars": 2,
    "pending": false,
-   "last_bar": "2026-12-08"
+   "last_bar": "2026-12-09"
   }
  },
  "history": [
@@ -211,9 +211,9 @@
   }
  ],
  "pending_exits": {},
- "last_bar": "2026-12-08",
+ "last_bar": "2026-12-09",
  "last_evening": {
-  "bar": "2026-12-08",
-  "text": "**IBS callout bot \u2014 signals from the Tue Dec 8 close**\n\nNo action at the Wed Dec 9 open.\n\n```\nSPY: close 724.36  IBS 0.77\nQQQ: close 649.73  IBS 0.70\nIWM: close 270.49  IBS 0.49\nDIA: close 507.52  IBS 0.93  [in position, held 1/10 days]\n```"
+  "bar": "2026-12-09",
+  "text": "**IBS callout bot \u2014 signals from the Wed Dec 9 close**\n\nNo action at the Thu Dec 10 open.\n\n```\nSPY: close 724.75  IBS 0.78\nQQQ: close 653.69  IBS 0.88\nIWM: close 272.44  IBS 0.82\nDIA: close 507.60  IBS 0.71  [in position, held 2/10 days]\n```"
  }
 }
