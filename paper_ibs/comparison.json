@@ -706,6 +706,31 @@
         },
         "max_drawdown": -0.05559755206577177
       }
+    },
+    {
+      "date": "2026-12-09",
+      "original": {
+        "equity": 1457.8115014004811,
+        "exposure": 0.25063963507731235,
+        "fills": [],
+        "skipped": [],
+        "next_open": {
+          "buys": [],
+          "sells": []
+        },
+        "max_drawdown": -0.060937953874116046
+      },
+      "cap85": {
+        "equity": 1457.6056338643205,
+        "exposure": 0.25063963507731235,
+        "fills": [],
+        "skipped": [],
+        "next_open": {
+          "buys": [],
+          "sells": []
+        },
+        "max_drawdown": -0.05559755206577177
+      }
     }
   ]
 }
