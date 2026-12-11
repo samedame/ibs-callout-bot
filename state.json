@@ -11,19 +11,19 @@
    "entry_date": "2026-12-10",
    "signal_ibs": 0.0329,
    "bars": 0,
-   "pending": true
+   "pending": false
   },
   "QQQ": {
    "entry_date": "2026-12-10",
    "signal_ibs": 0.0365,
    "bars": 0,
-   "pending": true
+   "pending": false
   },
   "IWM": {
    "entry_date": "2026-12-10",
    "signal_ibs": 0.0348,
    "bars": 0,
-   "pending": true
+   "pending": false
   }
  },
  "history": [
