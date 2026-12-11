@@ -3,9 +3,27 @@
   "DIA": {
    "entry_date": "2026-12-07",
    "signal_ibs": 0.084,
-   "bars": 2,
+   "bars": 3,
    "pending": false,
-   "last_bar": "2026-12-09"
+   "last_bar": "2026-12-10"
+  },
+  "SPY": {
+   "entry_date": "2026-12-10",
+   "signal_ibs": 0.0329,
+   "bars": 0,
+   "pending": true
+  },
+  "QQQ": {
+   "entry_date": "2026-12-10",
+   "signal_ibs": 0.0365,
+   "bars": 0,
+   "pending": true
+  },
+  "IWM": {
+   "entry_date": "2026-12-10",
+   "signal_ibs": 0.0348,
+   "bars": 0,
+   "pending": true
   }
  },
  "history": [
@@ -211,9 +229,9 @@
   }
  ],
  "pending_exits": {},
- "last_bar": "2026-12-09",
+ "last_bar": "2026-12-10",
  "last_evening": {
-  "bar": "2026-12-09",
-  "text": "**IBS callout bot \u2014 signals from the Wed Dec 9 close**\n\nNo action at the Thu Dec 10 open.\n\n```\nSPY: close 724.75  IBS 0.78\nQQQ: close 653.69  IBS 0.88\nIWM: close 272.44  IBS 0.82\nDIA: close 507.60  IBS 0.71  [in position, held 2/10 days]\n```"
+  "bar": "2026-12-10",
+  "text": "**IBS callout bot \u2014 signals from the Thu Dec 10 close**\n\n__BUY at the Fri Dec 11 open__ (market-on-open, 25% of the bot's capital per ETF):\n\u2022 **SPY** \u2014 IBS 0.03, close 703.50\n\u2022 **QQQ** \u2014 IBS 0.04, close 632.60\n\u2022 **IWM** \u2014 IBS 0.03, close 264.13\n\nA reminder with these orders posts at 9:00 AM ET (7:00 AM MT) on Fri Dec 11.\n\n```\nSPY: close 703.50  IBS 0.03  [BUY signal]\nQQQ: close 632.60  IBS 0.04  [BUY signal]\nIWM: close 264.13  IBS 0.03  [BUY signal]\nDIA: close 491.58  IBS 0.02  [in position, held 3/10 days]\n```"
  }
 }
