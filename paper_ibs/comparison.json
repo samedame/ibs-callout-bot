@@ -10,7 +10,11 @@
         }
       },
       "orders": {
-        "buys": [],
+        "buys": [
+          "SPY",
+          "QQQ",
+          "IWM"
+        ],
         "sells": []
       },
       "peak": 1500.0,
@@ -27,7 +31,11 @@
         }
       },
       "orders": {
-        "buys": [],
+        "buys": [
+          "SPY",
+          "QQQ",
+          "IWM"
+        ],
         "sells": []
       },
       "peak": 1500.0,
@@ -727,6 +735,39 @@
         "skipped": [],
         "next_open": {
           "buys": [],
+          "sells": []
+        },
+        "max_drawdown": -0.05559755206577177
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "original": {
+        "equity": 1446.2798224082362,
+        "exposure": 0.24466473102077163,
+        "fills": [],
+        "skipped": [],
+        "next_open": {
+          "buys": [
+            "SPY",
+            "QQQ",
+            "IWM"
+          ],
+          "sells": []
+        },
+        "max_drawdown": -0.060937953874116046
+      },
+      "cap85": {
+        "equity": 1446.0755833393634,
+        "exposure": 0.24466473102077163,
+        "fills": [],
+        "skipped": [],
+        "next_open": {
+          "buys": [
+            "SPY",
+            "QQQ",
+            "IWM"
+          ],
           "sells": []
         },
         "max_drawdown": -0.05559755206577177
