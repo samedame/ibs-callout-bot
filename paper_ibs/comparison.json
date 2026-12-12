@@ -1,46 +1,62 @@
 {
   "accounts": {
     "original": {
-      "cash": 1092.4261586779558,
+      "cash": 7.716291871778594,
       "unsettled": [],
       "positions": {
         "DIA": {
           "entry_date": "2026-12-07",
           "shares": 0.7198292717278097
+        },
+        "SPY": {
+          "entry_date": "2026-12-10",
+          "shares": 0.5141842341968508
+        },
+        "QQQ": {
+          "entry_date": "2026-12-10",
+          "shares": 0.5703294358833975
+        },
+        "IWM": {
+          "entry_date": "2026-12-10",
+          "shares": 1.369573152154251
         }
       },
       "orders": {
-        "buys": [
-          "SPY",
-          "QQQ",
-          "IWM"
-        ],
+        "buys": [],
         "sells": []
       },
       "peak": 1500.0,
       "max_drawdown": -0.060937953874116046,
-      "fills": 9
+      "fills": 12
     },
     "cap85": {
-      "cash": 1092.2718897059326,
+      "cash": 216.76689937587798,
       "unsettled": [],
       "positions": {
         "DIA": {
           "entry_date": "2026-12-07",
           "shares": 0.7197276197114245
+        },
+        "SPY": {
+          "entry_date": "2026-12-10",
+          "shares": 0.4150149978020065
+        },
+        "QQQ": {
+          "entry_date": "2026-12-10",
+          "shares": 0.46033163570112723
+        },
+        "IWM": {
+          "entry_date": "2026-12-10",
+          "shares": 1.1054275120255423
         }
       },
       "orders": {
-        "buys": [
-          "SPY",
-          "QQQ",
-          "IWM"
-        ],
+        "buys": [],
         "sells": []
       },
       "peak": 1500.0,
       "max_drawdown": -0.05559755206577177,
-      "fills": 9
+      "fills": 12
     }
   },
   "history": [
@@ -768,6 +784,69 @@
             "QQQ",
             "IWM"
           ],
+          "sells": []
+        },
+        "max_drawdown": -0.05559755206577177
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "original": {
+        "equity": 1449.108843478939,
+        "exposure": 0.9946751467934916,
+        "fills": [
+          {
+            "side": "buy",
+            "ticker": "SPY",
+            "price": 703.1914468688965,
+            "amount": 361.56995560205905
+          },
+          {
+            "side": "buy",
+            "ticker": "QQQ",
+            "price": 633.9668494262695,
+            "amount": 361.56995560205905
+          },
+          {
+            "side": "buy",
+            "ticker": "IWM",
+            "price": 264.0019301147461,
+            "amount": 361.56995560205905
+          }
+        ],
+        "skipped": [],
+        "next_open": {
+          "buys": [],
+          "sells": []
+        },
+        "max_drawdown": -0.060937953874116046
+      },
+      "cap85": {
+        "equity": 1448.1689201587592,
+        "exposure": 0.850316564346572,
+        "fills": [
+          {
+            "side": "buy",
+            "ticker": "SPY",
+            "price": 703.1914468688965,
+            "amount": 291.8349967766849
+          },
+          {
+            "side": "buy",
+            "ticker": "QQQ",
+            "price": 633.9668494262695,
+            "amount": 291.8349967766849
+          },
+          {
+            "side": "buy",
+            "ticker": "IWM",
+            "price": 264.0019301147461,
+            "amount": 291.8349967766849
+          }
+        ],
+        "skipped": [],
+        "next_open": {
+          "buys": [],
           "sells": []
         },
         "max_drawdown": -0.05559755206577177
