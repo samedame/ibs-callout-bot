@@ -17,6 +17,12 @@ Configuration (environment variables; in GitHub Actions they come from repositor
   TRADIER_MIN_GAP_S optional override of the pause between requests (default 0.55 s production, 1.1 s sandbox, to stay
                     under Tradier's 120 / 60 requests per minute).
 
+ALPACA FALLBACK (2026-12-09). Tradier market data now needs a funded account. When ALPACA_API_KEY_ID and
+ALPACA_API_SECRET_KEY are set, every /markets/ request this module makes is answered from Alpaca's free market data
+(tradier_alpaca.py, Tradier's JSON shape) when no Tradier key is set, or when Tradier refuses or fails. configured() is
+True with either source. Alpaca option quotes on the free plan are *indicative* (derived from OPRA, not exchange quotes);
+emulated quotes carry "source": "alpaca-..." and data_mode() says so. Alpaca keys only reach data.alpaca.markets.
+
 Self-check from a terminal (prints the mode, last price and quote age, never the token):
   TRADIER_API_KEY=... [TRADIER_BASE_URL=https://sandbox.tradier.com/v1] python tradier.py            # SPY
   TRADIER_API_KEY=... python tradier.py QQQ IWM
@@ -29,6 +35,11 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+
+try:                                    # package layout (apex_chronos/) or flat scripts (deliver/, repo root)
+    from . import tradier_alpaca as _alp_emu
+except ImportError:
+    import tradier_alpaca as _alp_emu
 
 BASES = {"production": "https://api.tradier.com/v1", "sandbox": "https://sandbox.tradier.com/v1"}
 UA = "ibs-alert-bots/1.0 (+tradier-client)"
@@ -52,8 +63,13 @@ def token(env=None):
     return (e.get("TRADIER_API_KEY") or e.get("TRADIER_TOKEN") or "").strip()
 
 
+def alpaca_configured(env=None):
+    return _alp_emu.available(env)
+
+
 def configured(env=None):
-    return bool(token(env))
+    """True when either Tradier (TRADIER_API_KEY) or the Alpaca fallback (ALPACA_API_KEY_ID + ALPACA_API_SECRET_KEY) is set."""
+    return bool(token(env)) or alpaca_configured(env)
 
 
 _HOST_MODE = {"api.tradier.com": "production", "sandbox.tradier.com": "sandbox"}
@@ -77,10 +93,16 @@ def mode(env=None):
 
 def data_mode(env=None):
     """Human label for alerts/logs: how fresh the prices from this key can be."""
+    if not token(env) and alpaca_configured(env):
+        return "Alpaca free data (indicative option quotes, IEX stock quotes)"
     return "Tradier sandbox (about 15 min delayed)" if mode(env) == "sandbox" else "Tradier production"
 
 
 def is_delayed(env=None):
+    """True for a sandbox key, and for the Alpaca fallback alone (indicative / 15-minute-old consolidated data), so the
+    bots keep their own free sources first, as they do with a sandbox key."""
+    if not token(env) and alpaca_configured(env):
+        return True
     return mode(env) == "sandbox"
 
 
@@ -96,7 +118,33 @@ def _min_gap(env=None):
 
 # ----------------------------------------------------------------------------- transport
 
+def _alpaca(path, params):
+    try:
+        return _alp_emu.markets_get(path, {k: v for k, v in (params or {}).items() if v is not None})
+    except Exception as e:  # noqa: BLE001 - EmulationError, AlpacaError, network
+        raise TradierError(f"alpaca fallback for {path}: {e}") from None
+
+
 def _get(path, params=None, env=None, opener=None, tries=3, sleep=time.sleep, clock=time.monotonic):
+    """GET one /markets endpoint: Tradier when its key is set, else (or when Tradier fails) the Alpaca fallback."""
+    if not path.startswith("/markets/"):
+        raise TradierError(f"refusing non-market path {path!r}")          # keeps this module read-only
+    if not token(env):
+        if alpaca_configured(env):
+            return _alpaca(path, params)
+        raise TradierError("TRADIER_API_KEY is not set")
+    try:
+        return _tradier_get(path, params, env=env, opener=opener, tries=tries, sleep=sleep, clock=clock)
+    except TradierError as e:
+        if alpaca_configured(env) and path in _alp_emu.SUPPORTED:
+            try:
+                return _alpaca(path, params)
+            except TradierError as e2:
+                raise TradierError(f"{e}; {e2}") from None
+        raise
+
+
+def _tradier_get(path, params=None, env=None, opener=None, tries=3, sleep=time.sleep, clock=time.monotonic):
     """GET one /markets endpoint and return the decoded JSON. Retries 429 / 5xx / network blips; fails fast on
     400 / 401 / 403 (bad key, wrong TRADIER_ENV, bad parameters) because repeating those never helps."""
     tok = token(env)
@@ -235,7 +283,7 @@ def daily_bars(symbol, days=90, env=None, today=None, **kw):
 
 def _check(symbols, env=None):
     if not configured(env):
-        print("TRADIER_API_KEY is not set: nothing to check.")
+        print("Neither TRADIER_API_KEY nor ALPACA_API_KEY_ID / ALPACA_API_SECRET_KEY is set: nothing to check.")
         return 1
     print(f"mode: {data_mode(env)}")
     try:
