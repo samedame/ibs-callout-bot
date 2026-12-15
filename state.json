@@ -3,30 +3,30 @@
   "DIA": {
    "entry_date": "2026-12-07",
    "signal_ibs": 0.084,
-   "bars": 4,
+   "bars": 5,
    "pending": false,
-   "last_bar": "2026-12-11"
+   "last_bar": "2026-12-14"
   },
   "SPY": {
    "entry_date": "2026-12-10",
    "signal_ibs": 0.0329,
-   "bars": 1,
+   "bars": 2,
    "pending": false,
-   "last_bar": "2026-12-11"
+   "last_bar": "2026-12-14"
   },
   "QQQ": {
    "entry_date": "2026-12-10",
    "signal_ibs": 0.0365,
-   "bars": 1,
+   "bars": 2,
    "pending": false,
-   "last_bar": "2026-12-11"
+   "last_bar": "2026-12-14"
   },
   "IWM": {
    "entry_date": "2026-12-10",
    "signal_ibs": 0.0348,
-   "bars": 1,
+   "bars": 2,
    "pending": false,
-   "last_bar": "2026-12-11"
+   "last_bar": "2026-12-14"
   }
  },
  "history": [
@@ -232,9 +232,9 @@
   }
  ],
  "pending_exits": {},
- "last_bar": "2026-12-11",
+ "last_bar": "2026-12-14",
  "last_evening": {
-  "bar": "2026-12-11",
-  "text": "**IBS callout bot \u2014 signals from the Fri Dec 11 close**\n\nNo action at the Mon Dec 14 open.\n\n```\nSPY: close 705.29  IBS 0.36  [in position, held 1/10 days]\nQQQ: close 640.57  IBS 0.65  [in position, held 1/10 days]\nIWM: close 263.25  IBS 0.23  [in position, held 1/10 days]\nDIA: close 490.21  IBS 0.03  [in position, held 4/10 days]\n```"
+  "bar": "2026-12-14",
+  "text": "**IBS callout bot \u2014 signals from the Mon Dec 14 close**\n\u26a0\ufe0f **Late message:** the Tue Dec 15 open (9:30 AM ET) has already passed. Check the current price before placing anything; if the ETF has gapped far from the close, skipping is allowed.\n\nNo action at the Tue Dec 15 open.\n\n```\nSPY: close 697.43  IBS 0.01  [in position, held 2/10 days]\nQQQ: close 631.80  IBS 0.00  [in position, held 2/10 days]\nIWM: close 260.92  IBS 0.01  [in position, held 2/10 days]\nDIA: close 485.31  IBS 0.01  [in position, held 5/10 days]\n```"
  }
 }
