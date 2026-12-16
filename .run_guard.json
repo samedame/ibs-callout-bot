@@ -1,10 +1,4 @@
 {
- "ibs-preopen:2026-12-01": {
-  "done_at": "2026-12-01T09:00:42-05:00",
-  "late_min": 0.7,
-  "status": "on_time",
-  "trigger": "cf-scheduler"
- },
  "ibs-preopen:2026-12-02": {
   "done_at": "2026-12-02T09:00:34-05:00",
   "late_min": 0.6,
@@ -61,6 +55,12 @@
  },
  "ibs-preopen:2026-12-15": {
   "done_at": "2026-12-15T09:00:36-05:00",
+  "late_min": 0.6,
+  "status": "on_time",
+  "trigger": "cf-scheduler"
+ },
+ "ibs-preopen:2026-12-16": {
+  "done_at": "2026-12-16T09:00:35-05:00",
   "late_min": 0.6,
   "status": "on_time",
   "trigger": "cf-scheduler"
