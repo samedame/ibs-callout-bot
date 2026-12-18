@@ -1,34 +1,5 @@
 {
- "positions": {
-  "DIA": {
-   "entry_date": "2026-12-07",
-   "signal_ibs": 0.084,
-   "bars": 5,
-   "pending": false,
-   "last_bar": "2026-12-14"
-  },
-  "SPY": {
-   "entry_date": "2026-12-10",
-   "signal_ibs": 0.0329,
-   "bars": 2,
-   "pending": false,
-   "last_bar": "2026-12-14"
-  },
-  "QQQ": {
-   "entry_date": "2026-12-10",
-   "signal_ibs": 0.0365,
-   "bars": 2,
-   "pending": false,
-   "last_bar": "2026-12-14"
-  },
-  "IWM": {
-   "entry_date": "2026-12-10",
-   "signal_ibs": 0.0348,
-   "bars": 2,
-   "pending": false,
-   "last_bar": "2026-12-14"
-  }
- },
+ "positions": {},
  "history": [
   {
    "entry_date": "2026-09-11",
@@ -229,12 +200,77 @@
    "sym": "IWM",
    "exit_signal_date": "2026-11-24",
    "reason": "close above yesterday's high"
+  },
+  {
+   "entry_date": "2026-12-10",
+   "signal_ibs": 0.0329,
+   "bars": 5,
+   "pending": false,
+   "last_bar": "2026-12-17",
+   "sym": "SPY",
+   "exit_signal_date": "2026-12-17",
+   "reason": "close above yesterday's high"
+  },
+  {
+   "entry_date": "2026-12-10",
+   "signal_ibs": 0.0365,
+   "bars": 5,
+   "pending": false,
+   "last_bar": "2026-12-17",
+   "sym": "QQQ",
+   "exit_signal_date": "2026-12-17",
+   "reason": "close above yesterday's high"
+  },
+  {
+   "entry_date": "2026-12-10",
+   "signal_ibs": 0.0348,
+   "bars": 5,
+   "pending": false,
+   "last_bar": "2026-12-17",
+   "sym": "IWM",
+   "exit_signal_date": "2026-12-17",
+   "reason": "close above yesterday's high"
+  },
+  {
+   "entry_date": "2026-12-07",
+   "signal_ibs": 0.084,
+   "bars": 8,
+   "pending": false,
+   "last_bar": "2026-12-17",
+   "sym": "DIA",
+   "exit_signal_date": "2026-12-17",
+   "reason": "close above yesterday's high"
   }
  ],
- "pending_exits": {},
- "last_bar": "2026-12-14",
+ "pending_exits": {
+  "SPY": {
+   "why": "close above yesterday's high",
+   "signal_bar": "2026-12-17",
+   "entry_date": "2026-12-10",
+   "held": 5
+  },
+  "QQQ": {
+   "why": "close above yesterday's high",
+   "signal_bar": "2026-12-17",
+   "entry_date": "2026-12-10",
+   "held": 5
+  },
+  "IWM": {
+   "why": "close above yesterday's high",
+   "signal_bar": "2026-12-17",
+   "entry_date": "2026-12-10",
+   "held": 5
+  },
+  "DIA": {
+   "why": "close above yesterday's high",
+   "signal_bar": "2026-12-17",
+   "entry_date": "2026-12-07",
+   "held": 8
+  }
+ },
+ "last_bar": "2026-12-17",
  "last_evening": {
-  "bar": "2026-12-14",
-  "text": "**IBS callout bot \u2014 signals from the Mon Dec 14 close**\n\u26a0\ufe0f **Late message:** the Tue Dec 15 open (9:30 AM ET) has already passed. Check the current price before placing anything; if the ETF has gapped far from the close, skipping is allowed.\n\nNo action at the Tue Dec 15 open.\n\n```\nSPY: close 697.43  IBS 0.01  [in position, held 2/10 days]\nQQQ: close 631.80  IBS 0.00  [in position, held 2/10 days]\nIWM: close 260.92  IBS 0.01  [in position, held 2/10 days]\nDIA: close 485.31  IBS 0.01  [in position, held 5/10 days]\n```"
+  "bar": "2026-12-17",
+  "text": "**IBS callout bot \u2014 signals from the Thu Dec 17 close**\n\u26a0\ufe0f No evening run was recorded for Tue Dec 15, Wed Dec 16: signals on those closes were not evaluated. Hold counts are re-counted from price history, so they are still right.\n\n__SELL at the Fri Dec 18 open__ (market-on-open, the whole position):\n\u2022 **SPY** \u2014 close above yesterday's high (bought at the Fri Dec 11 open, held 5 days)\n\u2022 **QQQ** \u2014 close above yesterday's high (bought at the Fri Dec 11 open, held 5 days)\n\u2022 **IWM** \u2014 close above yesterday's high (bought at the Fri Dec 11 open, held 5 days)\n\u2022 **DIA** \u2014 close above yesterday's high (bought at the Tue Dec 8 open, held 8 days)\n\nA reminder with these orders posts at 9:00 AM ET (7:00 AM MT) on Fri Dec 18.\n\n```\nSPY: close 719.14  IBS 0.99  [SELL signal]\nQQQ: close 667.39  IBS 0.98  [SELL signal]\nIWM: close 264.92  IBS 1.00  [SELL signal]\nDIA: close 490.23  IBS 0.98  [SELL signal]\n```"
  }
 }
