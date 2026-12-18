@@ -242,32 +242,7 @@
    "reason": "close above yesterday's high"
   }
  ],
- "pending_exits": {
-  "SPY": {
-   "why": "close above yesterday's high",
-   "signal_bar": "2026-12-17",
-   "entry_date": "2026-12-10",
-   "held": 5
-  },
-  "QQQ": {
-   "why": "close above yesterday's high",
-   "signal_bar": "2026-12-17",
-   "entry_date": "2026-12-10",
-   "held": 5
-  },
-  "IWM": {
-   "why": "close above yesterday's high",
-   "signal_bar": "2026-12-17",
-   "entry_date": "2026-12-10",
-   "held": 5
-  },
-  "DIA": {
-   "why": "close above yesterday's high",
-   "signal_bar": "2026-12-17",
-   "entry_date": "2026-12-07",
-   "held": 8
-  }
- },
+ "pending_exits": {},
  "last_bar": "2026-12-17",
  "last_evening": {
   "bar": "2026-12-17",
