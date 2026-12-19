@@ -243,9 +243,9 @@
   }
  ],
  "pending_exits": {},
- "last_bar": "2026-12-17",
+ "last_bar": "2026-12-18",
  "last_evening": {
-  "bar": "2026-12-17",
-  "text": "**IBS callout bot \u2014 signals from the Thu Dec 17 close**\n\u26a0\ufe0f No evening run was recorded for Tue Dec 15, Wed Dec 16: signals on those closes were not evaluated. Hold counts are re-counted from price history, so they are still right.\n\n__SELL at the Fri Dec 18 open__ (market-on-open, the whole position):\n\u2022 **SPY** \u2014 close above yesterday's high (bought at the Fri Dec 11 open, held 5 days)\n\u2022 **QQQ** \u2014 close above yesterday's high (bought at the Fri Dec 11 open, held 5 days)\n\u2022 **IWM** \u2014 close above yesterday's high (bought at the Fri Dec 11 open, held 5 days)\n\u2022 **DIA** \u2014 close above yesterday's high (bought at the Tue Dec 8 open, held 8 days)\n\nA reminder with these orders posts at 9:00 AM ET (7:00 AM MT) on Fri Dec 18.\n\n```\nSPY: close 719.14  IBS 0.99  [SELL signal]\nQQQ: close 667.39  IBS 0.98  [SELL signal]\nIWM: close 264.92  IBS 1.00  [SELL signal]\nDIA: close 490.23  IBS 0.98  [SELL signal]\n```"
+  "bar": "2026-12-18",
+  "text": "**IBS callout bot \u2014 signals from the Fri Dec 18 close**\n\nNo action at the Mon Dec 21 open.\n\n```\nSPY: close 727.39  IBS 0.92\nQQQ: close 677.90  IBS 1.00\nIWM: close 266.81  IBS 0.68\nDIA: close 495.34  IBS 0.71\n```"
  }
 }
