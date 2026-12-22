@@ -1,62 +1,28 @@
 {
   "accounts": {
     "original": {
-      "cash": 7.716291871778594,
+      "cash": 1469.4802499810066,
       "unsettled": [],
-      "positions": {
-        "DIA": {
-          "entry_date": "2026-12-07",
-          "shares": 0.7198292717278097
-        },
-        "SPY": {
-          "entry_date": "2026-12-10",
-          "shares": 0.5141842341968508
-        },
-        "QQQ": {
-          "entry_date": "2026-12-10",
-          "shares": 0.5703294358833975
-        },
-        "IWM": {
-          "entry_date": "2026-12-10",
-          "shares": 1.369573152154251
-        }
-      },
+      "positions": {},
       "orders": {
         "buys": [],
         "sells": []
       },
       "peak": 1500.0,
       "max_drawdown": -0.060937953874116046,
-      "fills": 12
+      "fills": 16
     },
     "cap85": {
-      "cash": 216.76689937587798,
+      "cash": 1464.5218853362367,
       "unsettled": [],
-      "positions": {
-        "DIA": {
-          "entry_date": "2026-12-07",
-          "shares": 0.7197276197114245
-        },
-        "SPY": {
-          "entry_date": "2026-12-10",
-          "shares": 0.4150149978020065
-        },
-        "QQQ": {
-          "entry_date": "2026-12-10",
-          "shares": 0.46033163570112723
-        },
-        "IWM": {
-          "entry_date": "2026-12-10",
-          "shares": 1.1054275120255423
-        }
-      },
+      "positions": {},
       "orders": {
         "buys": [],
         "sells": []
       },
       "peak": 1500.0,
       "max_drawdown": -0.05559755206577177,
-      "fills": 12
+      "fills": 16
     }
   },
   "history": [
@@ -918,6 +884,141 @@
       "cap85": {
         "equity": 1430.6601425183628,
         "exposure": 0.8484847009197394,
+        "fills": [],
+        "skipped": [],
+        "next_open": {
+          "buys": [],
+          "sells": []
+        },
+        "max_drawdown": -0.05559755206577177
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "original": {
+        "equity": 1473.8281697991265,
+        "exposure": 0.9947644562440204,
+        "fills": [],
+        "skipped": [],
+        "next_open": {
+          "buys": [],
+          "sells": [
+            "SPY",
+            "QQQ",
+            "IWM",
+            "DIA"
+          ]
+        },
+        "max_drawdown": -0.060937953874116046
+      },
+      "cap85": {
+        "equity": 1468.1234783157379,
+        "exposure": 0.8523510436434424,
+        "fills": [],
+        "skipped": [],
+        "next_open": {
+          "buys": [],
+          "sells": [
+            "SPY",
+            "QQQ",
+            "IWM",
+            "DIA"
+          ]
+        },
+        "max_drawdown": -0.05559755206577177
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "original": {
+        "equity": 1469.4802499810066,
+        "exposure": 0.0,
+        "fills": [
+          {
+            "side": "sell",
+            "ticker": "SPY",
+            "price": 716.6114857177735,
+            "amount": 368.4703280004608
+          },
+          {
+            "side": "sell",
+            "ticker": "QQQ",
+            "price": 664.5475648803712,
+            "amount": 379.01103779590755
+          },
+          {
+            "side": "sell",
+            "ticker": "IWM",
+            "price": 264.2278053588867,
+            "amount": 361.87930827217036
+          },
+          {
+            "side": "sell",
+            "ticker": "DIA",
+            "price": 489.5650925598145,
+            "amount": 352.4032840406891
+          }
+        ],
+        "skipped": [],
+        "next_open": {
+          "buys": [],
+          "sells": []
+        },
+        "max_drawdown": -0.060937953874116046
+      },
+      "cap85": {
+        "equity": 1464.5218853362367,
+        "exposure": 0.0,
+        "fills": [
+          {
+            "side": "sell",
+            "ticker": "SPY",
+            "price": 716.6114857177735,
+            "amount": 297.40451417005437
+          },
+          {
+            "side": "sell",
+            "ticker": "QQQ",
+            "price": 664.5475648803712,
+            "amount": 305.91226754258224
+          },
+          {
+            "side": "sell",
+            "ticker": "IWM",
+            "price": 264.2278053588867,
+            "amount": 292.0846854858434
+          },
+          {
+            "side": "sell",
+            "ticker": "DIA",
+            "price": 489.5650925598145,
+            "amount": 352.3535187618785
+          }
+        ],
+        "skipped": [],
+        "next_open": {
+          "buys": [],
+          "sells": []
+        },
+        "max_drawdown": -0.05559755206577177
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "original": {
+        "equity": 1469.4802499810066,
+        "exposure": 0.0,
+        "fills": [],
+        "skipped": [],
+        "next_open": {
+          "buys": [],
+          "sells": []
+        },
+        "max_drawdown": -0.060937953874116046
+      },
+      "cap85": {
+        "equity": 1464.5218853362367,
+        "exposure": 0.0,
         "fills": [],
         "skipped": [],
         "next_open": {
