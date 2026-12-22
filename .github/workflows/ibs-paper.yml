@@ -25,6 +25,8 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Update paper comparison
         env:
+          ALPACA_API_KEY_ID: ${{ secrets.ALPACA_API_KEY_ID }}
+          ALPACA_API_SECRET_KEY: ${{ secrets.ALPACA_API_SECRET_KEY }}
           TRADIER_API_KEY: ${{ secrets.TRADIER_API_KEY }}
           TRADIER_BASE_URL: ${{ secrets.TRADIER_BASE_URL }}
         run: python ibs_paper_compare.py
