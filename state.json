@@ -243,9 +243,9 @@
   }
  ],
  "pending_exits": {},
- "last_bar": "2026-12-28",
+ "last_bar": "2026-12-31",
  "last_evening": {
-  "bar": "2026-12-28",
-  "text": "**IBS callout bot \u2014 signals from the Mon Dec 28 close**\n\nNo action at the Tue Dec 29 open.\n\n```\nSPY: close 738.58  IBS 0.88\nQQQ: close 678.67  IBS 0.90\nIWM: close 267.21  IBS 0.37\nDIA: close 504.08  IBS 0.72\n```"
+  "bar": "2026-12-31",
+  "text": "**IBS callout bot \u2014 signals from the Thu Dec 31 close**\n\u26a0\ufe0f No evening run was recorded for Tue Dec 29, Wed Dec 30: signals on those closes were not evaluated. Hold counts are re-counted from price history, so they are still right.\n\nNo action at the Mon Jan 4 open.\n\n```\nSPY: close 723.41  IBS 0.45\nQQQ: close 662.52  IBS 0.44\nIWM: close 259.94  IBS 0.45\nDIA: close 494.26  IBS 0.44\n```"
  }
 }
