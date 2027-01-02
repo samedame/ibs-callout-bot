@@ -6,9 +6,6 @@
   "MU": {
    "entry_month": "2026-09"
   },
-  "INTC": {
-   "entry_month": "2026-09"
-  },
   "MPC": {
    "entry_month": "2026-09"
   },
@@ -24,14 +21,17 @@
   "AMGN": {
    "entry_month": "2026-12"
   },
-  "GILD": {
-   "entry_month": "2026-12"
+  "CSCO": {
+   "entry_month": "2027-01"
   },
-  "DE": {
-   "entry_month": "2026-12"
+  "V": {
+   "entry_month": "2027-01"
+  },
+  "REGN": {
+   "entry_month": "2027-01"
   }
  },
- "last_rebalanced_month": "2026-12",
+ "last_rebalanced_month": "2027-01",
  "history": [
   {
    "sym": "KLAC",
@@ -72,6 +72,21 @@
    "sym": "CVX",
    "entry_month": "2026-11",
    "exit_month": "2026-12"
+  },
+  {
+   "sym": "INTC",
+   "entry_month": "2026-09",
+   "exit_month": "2027-01"
+  },
+  {
+   "sym": "GILD",
+   "entry_month": "2026-12",
+   "exit_month": "2027-01"
+  },
+  {
+   "sym": "DE",
+   "entry_month": "2026-12",
+   "exit_month": "2027-01"
   }
  ]
 }
